@@ -1,13 +1,18 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1A,40:1A1B4B,75:7C3AED,100:00E5FF&height=230&section=header&text=Muhammad%20Zayd%20Dawood&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Agentic%20AI%20Engineer%20%C2%B7%20AI%20for%20Cybersecurity%20%C2%B7%20Software%20Engineering%20%40%20IIUI&descSize=18&descAlignY=58" width="100%" alt="Muhammad Zayd Dawood — Agentic AI Engineer · AI for Cybersecurity · Software Engineering @ IIUI">
 
 <p align="center">
-  <a href="https://github.com/zayddawood-0"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00E5FF&center=true&vCenter=true&width=920&lines=%24+whoami+%E2%86%92+agentic+AI+engineer+%2B+security+enthusiast;Building+autonomous+agents+that+defend+systems;Multi-Agent+Systems+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+SOC+Automation;Agentic+AI+%40+Panaversity+%C2%B7+BSSE+%40+IIUI" alt="Agentic AI engineer + security enthusiast · Building autonomous agents that defend systems · Multi-Agent Systems · RAG · MCP · SOC Automation"></a>
+  <a href="https://github.com/zayddawood-0"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00E5FF&center=true&vCenter=true&width=920&lines=%24+whoami+%E2%86%92+agentic+AI+engineer+%2B+security+enthusiast;Building+autonomous+agents+that+defend+systems;Open-source+contributor+%C2%B7+Hugging+Face+smolagents;Multi-Agent+Systems+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+SOC+Automation" alt="Agentic AI engineer + security enthusiast · Building autonomous agents that defend systems · Open-source contributor · Multi-Agent Systems · RAG · MCP · SOC Automation"></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-ruddy-eta-kuetcldrzu.vercel.app/"><img src="./badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Agentic%20AI%20%C3%97%20Cybersecurity-00E5FF?style=for-the-badge&labelColor=0A0E1A" alt="Focus: Agentic AI × Cybersecurity">
-  <img src="https://img.shields.io/badge/Stack-Multi--Agent%20%C2%B7%20RAG%20%C2%B7%20MCP-B026FF?style=for-the-badge&labelColor=0A0E1A" alt="Stack: Multi-Agent · RAG · MCP">
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-FF2E97?style=for-the-badge&labelColor=0A0E1A" alt="Open to internships and collaborations">
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaborations-FF2E97?style=for-the-badge&labelColor=0A0E1A" alt="Open to internships and collaborations">
 </p>
 
 ```bash
@@ -17,37 +22,49 @@ zayd@iiui:~$ cat about.yml
 ```yaml
 name:        Muhammad Zayd Dawood
 role:        Agentic AI Engineer  ·  AI-for-Security builder
-education:   BS Software Engineering
+education:   BS Software Engineering, International Islamic University Islamabad
 learning:    Agentic AI  ·  Forward Deployed Engineering
-building:    multi-agent copilots for code security, careers and admissions
+building:    Wardex, an explainable agentic-AI SOC analyst (Final Year Project)
+leadership:  General Secretary, Computer Science Society, IIUI
 interests:   [multi-agent systems, RAG, MCP, threat detection, SOC automation, secure code review]
 ```
 
-## About Me
-🤖 I build **multi-agent systems, RAG pipelines and MCP-powered tools** — agents that actually do work, not just chat<br>
-🛡️ I point those agents at **security problems**: alert triage, threat detection, explainable SOC analysis and AI-driven code review<br>
-⚡ Full-stack when needed — **Next.js / React** on the front, **FastAPI** on the back, **PostgreSQL + pgvector** for memory<br>
-🌐 Portfolio: **[portfolio-ruddy-eta-kuetcldrzu.vercel.app](https://portfolio-ruddy-eta-kuetcldrzu.vercel.app/)**
+## About
 
-## Connect With Me
-<p>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://portfolio-ruddy-eta-kuetcldrzu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1A1B4B?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="Portfolio"></a>
-</p>
+I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents that complete real work, not just chat. My focus is applying them to **security problems** such as alert triage, threat detection, explainable SOC analysis and AI-driven code review. When a project needs it, I work across the full stack with **Next.js / React**, **FastAPI** and **PostgreSQL + pgvector**.
+
+## Highlights
+
+| | |
+|---|---|
+| **Open source** | Contributor to **Hugging Face smolagents**; active issue reporting on **CrewAI** |
+| **Final Year Project** | **Wardex**, an agentic SOC analyst with cited evidence, confidence scores and human-approved response actions |
+| **Hackathons** | **AMD Developer Hackathon** (PatchPilotAI) · **Healthcare Hackathon 2026** (AI bone-age assessment from hand X-rays) |
+| **Leadership** | General Secretary, **Computer Science Society**, IIUI · Former General Secretary, **SENSE**, IIUI |
+
+## Open-Source Contributions
+
+> Each row links to the original pull request or issue. Status badges update live from GitHub.
+
+| Repository | Contribution | Reference | Status |
+|---|---|---|---|
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | Fixed the `@` matrix-multiplication operator in `LocalPythonExecutor` | [#2877](https://github.com/huggingface/smolagents/pull/2877) | ![status](https://img.shields.io/github/pulls/detail/state/huggingface/smolagents/2877?style=flat-square&label=PR&labelColor=0A0E1A) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Reported missing image-format validation in `save_artifact` for `file_path` | [#9602](https://github.com/crewAIInc/crewAI/issues/9602) | ![status](https://img.shields.io/github/issues/detail/state/crewAIInc/crewAI/9602?style=flat-square&label=issue&labelColor=0A0E1A) |
 
 ## Featured Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| 🔍 **PatchPilotAI** *(AMD Developer Hackathon)* | **Agentic code-review copilot** — a 7-agent pipeline (structure → bugs → **security** → performance → refactor → tests → executive summary) across C++, Java, JS/TS, Python and C# | Multi-agent pipeline · static analysis · OpenAI-compatible LLMs · AMD ROCm / vLLM |
-| 🎓 **Scholarship Copilot** *(in progress)* | Multi-agent **scholarship & admissions assistant** that finds, ranks and helps users prepare for programs abroad | Multi-agent AI · Claude Code · FastAPI |
-| 👁️ **[AI Facial Recognition Attendance](https://github.com/zayddawood-0/ai-facial-recognition-attendance)** | Automates classroom attendance with **face recognition + an AI agent** | DeepFace · LangGraph · FastAPI · pgvector · Next.js · Cloudflare Tunnel |
-| 💼 **[CareerBot AI](https://github.com/zayddawood-0/CareerBot_AI)** | Autonomous **AI job-hunting assistant** — scrapes, filters and matches live jobs on a schedule | React · FastAPI · Gemini · JobSpy · APScheduler |
-| 🧑‍💻 **[Building Digital FTEs](https://github.com/zayddawood-0/building-digital-ftes)** | 7 progressive examples of **AI "digital employees"** — memory, skills, semantic search, audit trails, custom MCP servers | OpenAI Agents SDK · FastMCP · Neon Postgres · pgvector · uv |
-| 🧱 **[Harness Engineering](https://github.com/zayddawood-0/harness-engineering)** | How to **constrain, inform, verify and observe** AI agents — guardrails as code | Python · Claude · observability |
-| 🕸️ **[Graph Engineering](https://github.com/zayddawood-0/graph-engineering)** | Commit DAGs, **knowledge graphs** and **governance graphs** for agent systems | Python · Claude · knowledge graphs |
-| 🎫 **[DeskFlow](https://github.com/zayddawood-0/deskflow)** | Full-stack **IT helpdesk & ticketing** system — SLA timers, assignment workflow, comments and **audit logging** | Next.js · FastAPI · PostgreSQL |
+| Project | Description | Built with | Activity |
+|---|---|---|---|
+| **Wardex** *(Final Year Project, private until release)* | Explainable **agentic-AI SOC analyst**: collects Wazuh logs, detects with Sigma rules mapped to MITRE ATT&CK, investigates with local LLMs and blocks threats only with human approval | Ollama · Wazuh · Sigma · Docker | ![status](https://img.shields.io/badge/status-in%20development-7C3AED?style=flat-square&labelColor=0A0E1A) |
+| **PatchPilotAI** *(AMD Developer Hackathon)* | **Agentic code-review copilot**: a 7-agent pipeline (structure → bugs → **security** → performance → refactor → tests → summary) across C++, Java, JS/TS, Python and C# | Multi-agent pipeline · static analysis · AMD ROCm / vLLM | ![status](https://img.shields.io/badge/repo-private-1A1B4B?style=flat-square&labelColor=0A0E1A) |
+| **[Sofia Assistant](https://github.com/zayddawood-0/sofia-assistant)** | Desktop **voice assistant** with emotion recognition and a 3D avatar | Python · Voice AI · VRoid | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/sofia-assistant?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[DeskFlow](https://github.com/zayddawood-0/deskflow)** | Full-stack **IT helpdesk & ticketing**: SLA timers, assignment workflow, comments and **audit logging** | Next.js · FastAPI · PostgreSQL | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/deskflow?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[AI Facial Recognition Attendance](https://github.com/zayddawood-0/ai-facial-recognition-attendance)** | Automated classroom attendance with **face recognition and an AI agent** | DeepFace · LangGraph · FastAPI · pgvector · Next.js | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/ai-facial-recognition-attendance?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[CareerBot AI](https://github.com/zayddawood-0/CareerBot_AI)** | Autonomous **job-search assistant** that scrapes, filters and matches live jobs on a schedule | React · FastAPI · Gemini · JobSpy · APScheduler | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/CareerBot_AI?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[Building Digital FTEs](https://github.com/zayddawood-0/building-digital-ftes)** | Seven progressive examples of **AI digital workers** with memory, skills, semantic search, audit trails and custom MCP servers | OpenAI Agents SDK · FastMCP · Neon · pgvector | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/building-digital-ftes?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[Harness Engineering](https://github.com/zayddawood-0/harness-engineering)** | Patterns to **constrain, inform, verify and observe** AI agents: guardrails as code | Python · Claude · observability | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/harness-engineering?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **[Graph Engineering](https://github.com/zayddawood-0/graph-engineering)** | Commit DAGs, **knowledge graphs** and **governance graphs** for agent systems | Python · Claude · knowledge graphs | ![last commit](https://img.shields.io/github/last-commit/zayddawood-0/graph-engineering?style=flat-square&label=updated&labelColor=0A0E1A&color=00E5FF) |
+| **Scholarship Copilot** *(in progress)* | Multi-agent **scholarship & admissions assistant** that finds, ranks and helps users prepare for programs abroad | Multi-agent AI · FastAPI · Claude Code | ![status](https://img.shields.io/badge/status-in%20development-7C3AED?style=flat-square&labelColor=0A0E1A) |
 
 ## Tech Stack
 
@@ -63,6 +80,7 @@ interests:   [multi-agent systems, RAG, MCP, threat detection, SOC automation, s
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logoColor=white)
 ![AMD ROCm](https://img.shields.io/badge/AMD%20ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
@@ -125,6 +143,10 @@ interests:   [multi-agent systems, RAG, MCP, threat detection, SOC automation, s
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zayddawood-0&theme=tokyonight" alt="Profile details and contribution graph" width="100%">
 </p>
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zayddawood-0&theme=tokyonight" alt="GitHub stats" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zayddawood-0&theme=tokyonight&utcOffset=5" alt="Most productive time" width="49%">
+</p>
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=zayddawood-0&hide_border=true&background=0A0E1A&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=00E5FF&sideNums=E0F7FF&sideLabels=B026FF&dates=8B9BB4&stroke=1A1B4B" alt="GitHub streak">
 </p>
 <p align="center">
@@ -136,6 +158,13 @@ interests:   [multi-agent systems, RAG, MCP, threat detection, SOC automation, s
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=zayddawood-0&theme=tokyonight&no-frame=true&no-bg=false&margin-w=6&row=1&column=7" alt="GitHub trophies">
 </p>
+
+<!-- Certifications: add each one with its verification link once issued, for example:
+## Certifications
+| Certification | Issuer | Verification |
+|---|---|---|
+| Certificate name | Issuer | [Verify](https://link-to-credential) |
+-->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=600&lines=%22Automate+the+toil.+Explain+the+threat.+Keep+humans+in+the+loop.%22" alt="Automate the toil. Explain the threat. Keep humans in the loop.">
