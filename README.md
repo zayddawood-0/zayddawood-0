@@ -100,9 +100,17 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
 
-### Computer Vision
+### Computer Vision & Deep Learning
 ![DeepFace](./badges/deepface.svg)
 ![Face Recognition](./badges/face-recognition.svg)
+![CNN](https://img.shields.io/badge/CNN%20%2F%20Deep%20Learning-FF6F00?style=for-the-badge&logoColor=white)
+![Medical Imaging](https://img.shields.io/badge/Medical%20Imaging%20AI-0EA5E9?style=for-the-badge&logoColor=white)
+
+### Voice AI & 3D
+![Speech-to-Text](https://img.shields.io/badge/Speech--to--Text-00E5FF?style=for-the-badge&logoColor=black)
+![Text-to-Speech](https://img.shields.io/badge/Text--to--Speech-B026FF?style=for-the-badge&logoColor=white)
+![Emotion Recognition](https://img.shields.io/badge/Emotion%20Recognition-FF2E97?style=for-the-badge&logoColor=white)
+![VRoid](https://img.shields.io/badge/VRoid%203D%20Avatars-1A1B4B?style=for-the-badge&logoColor=white)
 
 ### Frontend
 ![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
