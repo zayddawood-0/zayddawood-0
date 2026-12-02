@@ -84,6 +84,12 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logoColor=white)
 ![AMD ROCm](https://img.shields.io/badge/AMD%20ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![smolagents](https://img.shields.io/badge/smolagents-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling%20%26%20Function%20Calling-7C3AED?style=for-the-badge&logoColor=white)
+![Agent Memory](https://img.shields.io/badge/Agent%20Memory%20%26%20Semantic%20Search-1A1B4B?style=for-the-badge&logoColor=00E5FF)
+![Knowledge Graphs](https://img.shields.io/badge/Knowledge%20Graphs-0F766E?style=for-the-badge&logoColor=white)
+![Human in the Loop](https://img.shields.io/badge/Human--in--the--Loop-FF2E97?style=for-the-badge&logoColor=white)
 
 ### Cybersecurity
 ![SOC Automation](https://img.shields.io/badge/SOC%20Automation-0A0E1A?style=for-the-badge&logoColor=00E5FF)
@@ -100,11 +106,19 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
 
+### AI Security & Red Teaming
+![garak](https://img.shields.io/badge/NVIDIA%20garak-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![PyRIT](https://img.shields.io/badge/Microsoft%20PyRIT-0078D4?style=for-the-badge&logoColor=white)
+![LLM Red Teaming](https://img.shields.io/badge/LLM%20Red%20Teaming-B91C1C?style=for-the-badge&logoColor=white)
+![Prompt Injection Defense](https://img.shields.io/badge/Prompt%20Injection%20Defense-0A0E1A?style=for-the-badge&logoColor=00E5FF)
+![Explainable AI](https://img.shields.io/badge/Explainable%20AI-7C3AED?style=for-the-badge&logoColor=white)
+
 ### Computer Vision & Deep Learning
 ![DeepFace](./badges/deepface.svg)
 ![Face Recognition](./badges/face-recognition.svg)
 ![CNN](https://img.shields.io/badge/CNN%20%2F%20Deep%20Learning-FF6F00?style=for-the-badge&logoColor=white)
 ![Medical Imaging](https://img.shields.io/badge/Medical%20Imaging%20AI-0EA5E9?style=for-the-badge&logoColor=white)
+![Image Classification](https://img.shields.io/badge/Image%20Classification%20%26%20Regression-1F2937?style=for-the-badge&logoColor=white)
 
 ### Voice AI & 3D
 ![Speech-to-Text](https://img.shields.io/badge/Speech--to--Text-00E5FF?style=for-the-badge&logoColor=black)
@@ -120,6 +134,8 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Responsive UI](https://img.shields.io/badge/Responsive%20Dashboards-0A0E1A?style=for-the-badge&logoColor=00E5FF)
 
 ### Backend & Languages
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -128,6 +144,11 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![REST](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![asyncpg](https://img.shields.io/badge/asyncpg-336791?style=for-the-badge&logoColor=white)
+![JobSpy](https://img.shields.io/badge/JobSpy%20%2F%20Web%20Scraping-E8710A?style=for-the-badge&logoColor=white)
+![Auth & RBAC](https://img.shields.io/badge/Auth%20%26%20Role--Based%20Access-B026FF?style=for-the-badge&logoColor=white)
+![Audit Logging](https://img.shields.io/badge/Audit%20Logging-1A1B4B?style=for-the-badge&logoColor=00E5FF)
+![Data Structures](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge&logoColor=white)
 
 ### Databases & Vector Stores
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -138,6 +159,8 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ### DevOps & Tools
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -145,6 +168,7 @@ I build **multi-agent systems, RAG pipelines and MCP-powered tools**: agents tha
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white)
+![opencode](https://img.shields.io/badge/opencode-1F2937?style=for-the-badge&logoColor=white)
 
 ## GitHub Stats
 <p align="center">
