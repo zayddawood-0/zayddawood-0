@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Muhammad Zayd Dawood — Agentic AI Engineer" width="100%"/>
+<img src="badges/banner.svg" alt="Muhammad Zayd Dawood — Agentic AI Engineer" width="100%"/>
 
 <a href="https://portfolio-ruddy-eta-kuetcldrzu.vercel.app/"><img src="https://img.shields.io/badge/portfolio-visit-A78BFA?style=for-the-badge&labelColor=0B0B14&logo=vercel&logoColor=A78BFA" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/linkedin-connect-22D3EE?style=for-the-badge&labelColor=0B0B14&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
@@ -9,7 +9,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="badges/divider.svg" width="100%"/>
 
 ### `>_ whoami`
 
@@ -25,15 +25,15 @@ goals:
 side_quests: [General Secretary @ Computer Science Society IIUI, hackathons]
 ```
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="badges/divider.svg" width="100%"/>
 
 ### `>_ tools --list`
 
 <div align="center">
-<img src="assets/stack.svg" alt="Tech stack mapped onto the agent loop: perceive, reason, act, remember, defend, ship" width="100%"/>
+<img src="badges/stack.svg" alt="Tech stack mapped onto the agent loop: perceive, reason, act, remember, defend, ship" width="100%"/>
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="badges/divider.svg" width="100%"/>
 
 ### `>_ ps aux | grep building`
 
@@ -49,18 +49,20 @@ side_quests: [General Secretary @ Computer Science Society IIUI, hackathons]
 - 🛠️ **crewAIInc/crewAI** — [#9602](https://github.com/crewAIInc/crewAI/issues/9602) `save_artifact` skipped the image-format check for `file_path`
 - 🔭 next up: **NVIDIA/garak** · **microsoft/PyRIT**
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="badges/divider.svg" width="100%"/>
 
 ### `>_ agent.metrics()`
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zayddawood-0&show_icons=true&count_private=true&hide_border=true&bg_color=0B0B14&title_color=A78BFA&icon_color=FBBF24&text_color=E4E4F0&ring_color=A78BFA" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com?user=zayddawood-0&hide_border=true&background=0B0B14&ring=A78BFA&fire=FBBF24&currStreakLabel=A78BFA&sideLabels=8A8AA3&currStreakNum=E4E4F0&sideNums=E4E4F0&dates=8A8AA3&stroke=26263A" alt="Streak"/>
+<img width="100%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zayddawood-0&bg_color=0B0B14&color=8A8AA3&line=A78BFA&point=FBBF24&area=true&area_color=A78BFA&hide_border=true&title_color=E4E4F0&custom_title=reasoning%20steps%20over%20time" alt="Activity graph"/>
+<img height="170" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+<img height="170" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=zayddawood-0&hide_border=true&background=0B0B14&ring=A78BFA&fire=FBBF24&currStreakLabel=A78BFA&sideLabels=8A8AA3&currStreakNum=E4E4F0&sideNums=E4E4F0&dates=8A8AA3" alt="Streak"/>
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="badges/divider.svg" width="100%"/>
 
 <details>
 <summary><code>>_ agent run --verbose</code> &nbsp;(click to expand the trace)</summary>
